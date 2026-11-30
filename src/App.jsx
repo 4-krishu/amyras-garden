@@ -3,7 +3,7 @@ import { useState, useRef } from "react";
 import "./App.css";
 import Flower from "./components/Flower";
 
-import musicFile from "./assets/music/amyras-garden-blooming.mp3";
+import musicFile from "./assets/music/blessys-garden-blooming.mp3";
 
 import heroFlower from "./assets/flowers/flower9.png";
 
