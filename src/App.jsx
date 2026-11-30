@@ -99,7 +99,7 @@ export default function App() {
   });
 };
 
-  const amyraBloom = () => {
+  const blessyBloom = () => {
     startMusic();
 
     if (bloomRunning.current) return;
@@ -164,18 +164,19 @@ export default function App() {
               Garden For My
             </div>
 
-            <div className="amyra-title">
-              Amyra
+            <div className="blessy-title">
+              Blessy
             </div>
 
             <p>
               Press anywhere to
               <br />
+
               plant flowers
             </p>
 
             <span>
-              ✨ or press Amyra Bloom
+              ✨ or press Blessy Bloom
             </span>
 
           </div>
@@ -191,7 +192,7 @@ export default function App() {
 
       {started && (
         <div className="garden-header">
-          Amyra's Garden
+          Blessy's Garden
         </div>
       )}
 {showLetter && (
@@ -202,7 +203,7 @@ export default function App() {
       setOpenLetter(true);
     }}
   >
-    💌 A Letter For Amyra
+    💌 A Letter For Blessy
   </button>
 )}
       <div className="controls">
@@ -220,10 +221,10 @@ export default function App() {
           className="control-btn"
           onClick={(e) => {
             e.stopPropagation();
-            amyraBloom();
+            blessyBloom();
           }}
         >
-          ✨ Amyra Bloom
+          ✨ Blessy Bloom
         </button>
       </div>
 
@@ -242,7 +243,7 @@ export default function App() {
       className="letter-card"
       onClick={(e) => e.stopPropagation()}
     >
-      <h2>For Amyra ❤️</h2>
+      <h2>For Blessy ❤️</h2>
 
       <p>
         I could have bought flowers.
