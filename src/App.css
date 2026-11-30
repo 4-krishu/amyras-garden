@@ -99,7 +99,7 @@ body {
   font-weight: 600;
 }
 
-.amyra-title {
+.blessy-title {
   font-family: "Great Vibes", cursive;
 
   font-size: 110px;
@@ -323,7 +323,7 @@ body {
     font-size: 22px;
   }
 
-  .amyra-title {
+  .blessy-title {
   font-size: 72px;
 
   line-height: 1.25;
@@ -349,6 +349,7 @@ body {
     font-size: 15px;
   }
 }
+
 /* ================= LETTER ================= */
 
 .letter-btn {
