@@ -246,30 +246,30 @@ export default function App() {
       <h2>For Blessy ❤️</h2>
 
       <p>
-        I could have bought flowers.
+        I could have simply sent you flowers.
         <br /><br />
 
-        Instead, I built a garden.
-
-        <br /><br />
-
-        Every flower blooming here
-        carries something more valuable
-        than money.
+        Instead, I built you a garden.
 
         <br /><br />
 
-        It carries my time,
-        my effort,
-        and a little piece of my heart.
+        I knew you were feeling a little sad today, so I wanted to create something that might bring a smile to your face.
 
         <br /><br />
 
-        Thank you for being someone worth
-        building a garden for.
-
+        But you didn't just visit this garden; you made it bloom with your own hands, giving life to every little flower.
         <br /><br />
 
+        And that's why you deserve this letter, because every flower here carries something more valuable than money.
+        <br /><br />
+        It carries my time, my effort, and a little piece of my heart.
+        <br /><br />
+
+        So, here's my little way of saying that I'd love to keep making you smile, today and every day.
+        <br /><br />
+
+        I love you, Blessy. love you so much baccha. 
+        <br /><br />
         🌷❤️
       </p>
 
